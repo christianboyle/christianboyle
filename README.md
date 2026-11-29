@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-BDVMQ9kEs4BdNOzA-FgylHA-t500x500.jpg">](https://soundcloud.com/nannamakina/nanna-makina-b2b-cadzow-the-o2)
+[<img align="left" width="100" src="https://i1.sndcdn.com/avatars-000002684094-jq4zae-t500x500.jpg">](https://soundcloud.com/djcammy/cammy-break-yo-face)
 
-**Artist**: Nanna Makina 
+**Artist**: Dj Cammy 
 
-**Track**: Nanna Makina b2b Cadzow @ The O2 Glasgow 30/10/26
+**Track**: CAMMY - Break Yo Face
 
-Last updated at 11/29/2026, 2:32:29 PM
+Last updated at 11/29/2026, 2:33:39 PM
