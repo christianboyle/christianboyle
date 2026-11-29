@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-GyQV1fYaVBDZ6RZH-VUdo9Q-t500x500.jpg">](https://soundcloud.com/brad_shaw/dj-cammy-compliation)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-BDVMQ9kEs4BdNOzA-FgylHA-t500x500.jpg">](https://soundcloud.com/nannamakina/nanna-makina-b2b-cadzow-the-o2)
 
-**Artist**: Rave Music 
+**Artist**: Nanna Makina 
 
-**Track**: 2000 - 2009 Rave Music Compilation
+**Track**: Nanna Makina b2b Cadzow @ The O2 Glasgow 30/10/26
 
-Last updated at 11/29/2026, 2:34:39 PM
+Last updated at 11/29/2026, 2:36:05 PM
