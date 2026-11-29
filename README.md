@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-ys887NyHuzPoI69R-IHhhUw-t500x500.jpg">](https://soundcloud.com/jakazid/life-beyond-dj-noriken-remix)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-BDVMQ9kEs4BdNOzA-FgylHA-t500x500.jpg">](https://soundcloud.com/nannamakina/nanna-makina-b2b-cadzow-the-o2)
 
-**Artist**: JAKAZiD 
+**Artist**: Nanna Makina 
 
-**Track**: Life Beyond (DJ Noriken Remix)
+**Track**: Nanna Makina b2b Cadzow @ The O2 Glasgow 30/10/26
 
-Last updated at 11/29/2026, 8:02:38 AM
+Last updated at 11/29/2026, 1:50:14 PM
