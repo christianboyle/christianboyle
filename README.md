@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-BDVMQ9kEs4BdNOzA-FgylHA-t500x500.jpg">](https://soundcloud.com/nannamakina/nanna-makina-b2b-cadzow-the-o2)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-ShJGXfiLKcbxu6nz-LrC6Jw-t500x500.jpg">](https://soundcloud.com/lumyere/lucky)
 
-**Artist**: Nanna Makina 
+**Artist**: iumi 
 
-**Track**: Nanna Makina b2b Cadzow @ The O2 Glasgow 30/10/26
+**Track**: lucky me (hiwyy)
 
-Last updated at 11/30/2026, 6:19:30 AM
+Last updated at 11/30/2026, 9:28:56 AM
