@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-hv08eiJUYHyzAMsq-2zIB8g-t500x500.jpg">](https://soundcloud.com/user-318771271-928261520/dj-pleasure-on-djs-factory-the)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-azipoPNm1AnnyDEw-vp99Yw-t500x500.jpg">](https://soundcloud.com/dnzrecords/rob-ej-girlfriend)
 
-**Artist**: DJ Pleasure 
+**Artist**: Rob EJ 
 
-**Track**: Dj Pleasure on DJs Factory 🏭 "The Scene" DJ Award appreciation mix
+**Track**: Rob EJ - Girlfriend
 
-Last updated at 12/1/2026, 11:01:42 AM
+Last updated at 12/1/2026, 11:03:17 AM
