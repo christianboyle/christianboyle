@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-kDopFynjJ6IoYI1Y-yStzEw-t500x500.jpg">](https://soundcloud.com/aaron-cadzow-2/cadzow-full-power-makina-elrow)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-s8OxAdejFptJR2pf-YUmkwQ-t500x500.jpg">](https://soundcloud.com/unknownmin123/stupid-lies-makina)
 
-**Artist**: CADZOW 
+**Artist**: Tike 
 
-**Track**: CADZOW | FULL POWER MAKINA @ ELROW IN THE ROYAL HIGHLAND CENTRE
+**Track**: Stupid Lies (Makina)
 
-Last updated at 12/1/2026, 6:46:21 PM
+Last updated at 12/2/2026, 6:09:53 AM
