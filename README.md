@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-ON0aLCWk6nvZqi9r-hVItcw-t500x500.jpg">](https://soundcloud.com/djspykz/gav-g-style-uk-hardcore-mix)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-fsRAeo6NpaFe9cyT-DkzWhw-t500x500.jpg">](https://soundcloud.com/user-668791245/dj-clevy-x-santa-mix-2026)
 
-**Artist**: DJ Spykz 
+**Artist**: DJ CLEVY 
 
-**Track**: GAV G-STYLE UK HARDCORE MIX.wav
+**Track**: Dj Clevy - December mix 2026 (last mix of the year) 🎅🏻 🔊 Makina/Gbx 🏴󠁧󠁢󠁳󠁣󠁴󠁿 🏴󠁧󠁢󠁥󠁮󠁧󠁿 🇮🇪 🏴󠁧󠁢󠁷󠁬󠁳󠁿 🌎
 
-Last updated at 12/2/2026, 11:20:42 AM
+Last updated at 12/2/2026, 2:22:59 PM
