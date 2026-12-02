@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-azipoPNm1AnnyDEw-vp99Yw-t500x500.jpg">](https://soundcloud.com/dnzrecords/rob-ej-girlfriend)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-kDopFynjJ6IoYI1Y-yStzEw-t500x500.jpg">](https://soundcloud.com/aaron-cadzow-2/cadzow-full-power-makina-elrow)
 
-**Artist**: Rob EJ 
+**Artist**: CADZOW 
 
-**Track**: Rob EJ - Girlfriend
+**Track**: CADZOW | FULL POWER MAKINA @ ELROW IN THE ROYAL HIGHLAND CENTRE
 
-Last updated at 12/1/2026, 11:03:17 AM
+Last updated at 12/1/2026, 6:46:21 PM
