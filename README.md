@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-a6zyBmzDVWePDYyT-p7ts3g-t500x500.jpg">](https://soundcloud.com/hard_hooks/hard-hooks-b2b-inf3rnus-vol-1)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-ON0aLCWk6nvZqi9r-hVItcw-t500x500.jpg">](https://soundcloud.com/djspykz/gav-g-style-uk-hardcore-mix)
 
-**Artist**: Hard Hooks, INF3RNUS 
+**Artist**: DJ Spykz 
 
-**Track**: Hard Hooks b2b INF3RNUS vol 1
+**Track**: GAV G-STYLE UK HARDCORE MIX.wav
 
-Last updated at 12/2/2026, 9:41:57 AM
+Last updated at 12/2/2026, 11:20:42 AM
