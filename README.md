@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-s8OxAdejFptJR2pf-YUmkwQ-t500x500.jpg">](https://soundcloud.com/unknownmin123/stupid-lies-makina)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-a6zyBmzDVWePDYyT-p7ts3g-t500x500.jpg">](https://soundcloud.com/hard_hooks/hard-hooks-b2b-inf3rnus-vol-1)
 
-**Artist**: Tike 
+**Artist**: Hard Hooks, INF3RNUS 
 
-**Track**: Stupid Lies (Makina)
+**Track**: Hard Hooks b2b INF3RNUS vol 1
 
-Last updated at 12/2/2026, 6:15:35 AM
+Last updated at 12/2/2026, 8:34:10 AM
