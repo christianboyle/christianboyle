@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-23cnaCEeXlkc3mgY-cR5Jrw-t500x500.jpg">](https://soundcloud.com/barongfamily/wiwek-puncha)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-KGLTIKwV4Eibf2vV-shTY4Q-t500x500.png">](https://soundcloud.com/aurachildbeatz/jaglion-2)
 
-**Artist**: Wiwek 
+**Artist**: AuraChild 
 
-**Track**: Wiwek - PUNCHA
+**Track**: JAGLION
 
-Last updated at 12/4/2026, 4:02:01 PM
+Last updated at 12/4/2026, 4:04:15 PM
