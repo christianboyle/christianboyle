@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-mrf0tDGZrWsbOtaR-OdzgPA-t500x500.jpg">](https://soundcloud.com/user-637448757/hunee-240414)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-iGpyxlzGe9SuzIdU-G8oryQ-t500x500.png">](https://soundcloud.com/canaryyellowmusic/playboi-carti-olympian-canary-yellow-edit)
 
-**Artist**: NTS - Jazz / Soul / Latin / Disco 
+**Artist**: canary yellow 
 
-**Track**: Hunee 240414
+**Track**: Playboi Carti - OLYMPIAN (canary yellow Edit)
 
-Last updated at 12/4/2026, 10:33:42 AM
+Last updated at 12/4/2026, 2:06:03 PM
