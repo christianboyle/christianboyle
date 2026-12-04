@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-iGpyxlzGe9SuzIdU-G8oryQ-t500x500.png">](https://soundcloud.com/canaryyellowmusic/playboi-carti-olympian-canary-yellow-edit)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-23cnaCEeXlkc3mgY-cR5Jrw-t500x500.jpg">](https://soundcloud.com/barongfamily/wiwek-puncha)
 
-**Artist**: canary yellow 
+**Artist**: Wiwek 
 
-**Track**: Playboi Carti - OLYMPIAN (canary yellow Edit)
+**Track**: Wiwek - PUNCHA
 
-Last updated at 12/4/2026, 2:07:49 PM
+Last updated at 12/4/2026, 4:02:01 PM
