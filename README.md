@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-lAYzHAfunbVxeQWd-Z0xusw-t500x500.jpg">](https://soundcloud.com/sorzaofficial/bondel)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-vMtzruiJtdbrdseQ-LRV7vw-t500x500.jpg">](https://soundcloud.com/dnzrecords/dj-kambel-equal-power)
 
-**Artist**: Sorza, not yes & Zack from sales  
+**Artist**: DJ Kambel 
 
-**Track**: Bondel
+**Track**: DJ Kambel - Equal Power
 
-Last updated at 12/4/2026, 4:32:47 PM
+Last updated at 12/4/2026, 5:39:21 PM
