@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-G9TfTmYYQaQ1Q1Ho-4uzYNQ-t500x500.jpg">](https://soundcloud.com/froggore/11-shower-beers)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-vMtzruiJtdbrdseQ-LRV7vw-t500x500.jpg">](https://soundcloud.com/dnzrecords/dj-kambel-equal-power)
 
-**Artist**: FROGGORE 
+**Artist**: DJ Kambel 
 
-**Track**: FROGGORE - 11 SHOWER BEERS
+**Track**: DJ Kambel - Equal Power
 
-Last updated at 12/4/2026, 4:27:17 PM
+Last updated at 12/4/2026, 4:28:17 PM
