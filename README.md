@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-KGLTIKwV4Eibf2vV-shTY4Q-t500x500.png">](https://soundcloud.com/aurachildbeatz/jaglion-2)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-jCjLglD9Gahds1Hs-hFCf2Q-t500x500.jpg">](https://soundcloud.com/renexy/skin)
 
-**Artist**: AuraChild 
+**Artist**: renexy 
 
-**Track**: JAGLION
+**Track**: skin ft ivoruu
 
-Last updated at 12/4/2026, 4:04:15 PM
+Last updated at 12/4/2026, 4:05:41 PM
