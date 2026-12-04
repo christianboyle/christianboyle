@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-rVgmSETcg8xImDJS-7RSVzQ-t500x500.jpg">](https://soundcloud.com/bangerangpacks/mainstage-serum-2-presets-pack)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-G9TfTmYYQaQ1Q1Ho-4uzYNQ-t500x500.jpg">](https://soundcloud.com/froggore/11-shower-beers)
 
-**Artist**: Bangerang Serum Packs 
+**Artist**: FROGGORE 
 
-**Track**: MAINSTAGE Serum 2 Presets Pack (+ MIDI) | DEMO TRACKS
+**Track**: FROGGORE - 11 SHOWER BEERS
 
-Last updated at 12/4/2026, 4:24:22 PM
+Last updated at 12/4/2026, 4:27:17 PM
