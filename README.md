@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-u430uou1IB2dYYvu-l0PVLw-t500x500.jpg">](https://soundcloud.com/musicbytvboo/stuffme8)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-a6zyBmzDVWePDYyT-p7ts3g-t500x500.jpg">](https://soundcloud.com/hard_hooks/hard-hooks-b2b-inf3rnus-vol-1)
 
-**Artist**: TVBOO 
+**Artist**: Hard Hooks, INF3RNUS 
 
-**Track**: Stuff Me Vol. VIII
+**Track**: Hard Hooks b2b INF3RNUS vol 1
 
-Last updated at 12/5/2026, 11:36:44 AM
+Last updated at 12/5/2026, 6:56:38 PM
