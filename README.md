@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-GQSOoNMx2HGtoKiS-04SLwA-t500x500.jpg">](https://soundcloud.com/yuerixoxo/signalw-starry-law-nova)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-QxrAHnz6vFahG83x-7S12rQ-t500x500.jpg">](https://soundcloud.com/rexy_dexy_music/crazy-in-love-rexy-dexy-remix)
 
-**Artist**: yueri, starry, law, nova, 1sliver 
+**Artist**: REXY=DEXY,  Beyoncé , JAY-Z 
 
-**Track**: signal(near,min)
+**Track**: CRAZY IN LOVE (REXY=DEXY REMIX)
 
-Last updated at 12/6/2026, 2:55:53 PM
+Last updated at 12/7/2026, 6:12:00 AM
