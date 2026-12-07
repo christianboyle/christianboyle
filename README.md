@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-zgKgkjSseGGYkDOg-DHpzJA-t500x500.jpg">](https://soundcloud.com/tranceformerz-683812766/now-thats-what-i-call-1)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-ZkiVyu0rbAHGlHix-sbTOCw-t500x500.jpg">](https://soundcloud.com/djainzi/dj-ainzi-rock-star)
 
-**Artist**: TranceAdiKt 
+**Artist**: Dj Ainzi (Donk House Records) 
 
-**Track**: Now That's What I Call Uplifting Trance Vol 3
+**Track**: Dj Ainzi - Rock Star
 
-Last updated at 12/7/2026, 11:16:48 AM
+Last updated at 12/7/2026, 11:17:48 AM
