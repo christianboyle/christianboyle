@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-QxrAHnz6vFahG83x-7S12rQ-t500x500.jpg">](https://soundcloud.com/rexy_dexy_music/crazy-in-love-rexy-dexy-remix)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-YthZkBfSedfjGAan-t3xNoA-t500x500.jpg">](https://soundcloud.com/spacelabrecords/a1-carmine-shroud-1?in=spacelabrecords/sets/foreign-material-pareidolia-ep)
 
-**Artist**: REXY=DEXY,  Beyoncé , JAY-Z 
+**Artist**: Foreign Material 
 
-**Track**: CRAZY IN LOVE (REXY=DEXY REMIX)
+**Track**: A1. Carmine Shroud
 
-Last updated at 12/7/2026, 8:09:49 AM
+Last updated at 12/7/2026, 8:11:34 AM
