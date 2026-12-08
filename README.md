@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-IpuzIw1n6GNHes42-vRc4Uw-t500x500.jpg">](https://soundcloud.com/laeces/pace)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-0ARpdk4GgfCQB2io-k8ipWQ-t500x500.jpg">](https://soundcloud.com/djdeadname/dj-deadname-b2b-djpt-sustain-release-year-12?in=djdeadname/sets/mixes)
 
-**Artist**: Laces & TEEN 
+**Artist**: DJ DEADNAME, DJPT 
 
-**Track**: laces & TEEN - Pace
+**Track**: DJ DEADNAME B2B DJPT @ Sustain-Release Year 12
 
-Last updated at 12/8/2026, 2:49:38 PM
+Last updated at 12/8/2026, 2:50:50 PM
