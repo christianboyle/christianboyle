@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-wxlsgXyLVjpn97Bn-bLxtsA-t500x500.jpg">](https://soundcloud.com/hkcrlive/weather-predictioncloudy-ku-feat-d-v-d-01082022)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-IpuzIw1n6GNHes42-vRc4Uw-t500x500.jpg">](https://soundcloud.com/laeces/pace)
 
-**Artist**: HKCR 
+**Artist**: Laces & TEEN 
 
-**Track**: Weather Prediction｜Cloudy Ku feat D V D - 01/08/2022
+**Track**: laces & TEEN - Pace
 
-Last updated at 12/8/2026, 2:48:30 PM
+Last updated at 12/8/2026, 2:49:38 PM
