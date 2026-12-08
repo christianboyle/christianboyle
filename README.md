@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-N8GtN6LTkoLnyoli-ByZSJg-t500x500.jpg">](https://soundcloud.com/stratisbambam/release-tha-beast-v3)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-RTeYsbkVav2MpFVz-KYFDew-t500x500.jpg">](https://soundcloud.com/dj-des-2009-1/ode-12)
 
-**Artist**: INF3RNUS 
+**Artist**: Dj Des 
 
-**Track**: Release Tha Beast v3
+**Track**: Ode to Glasgows  Legendary Archaos , Destiny and 23rd Precinct ...... Part 12
 
-Last updated at 12/7/2026, 5:40:54 PM
+Last updated at 12/7/2026, 8:05:13 PM
