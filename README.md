@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-RTeYsbkVav2MpFVz-KYFDew-t500x500.jpg">](https://soundcloud.com/dj-des-2009-1/ode-12)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-85QgmQvaNeGRSHDh-U6uLww-t500x500.jpg">](https://soundcloud.com/cltxx/premiere-cltx-heartbrok3n)
 
-**Artist**: Dj Des 
+**Artist**: CLTX 
 
-**Track**: Ode to Glasgows  Legendary Archaos , Destiny and 23rd Precinct ...... Part 12
+**Track**: PREMIERE: CLTX - HEARTBROK3N (SUMMIT Remix)
 
-Last updated at 12/8/2026, 12:19:38 PM
+Last updated at 12/8/2026, 2:41:39 PM
