@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-YDSby75BPw2Wd7yg-9dudzA-t500x500.jpg">](https://soundcloud.com/djfinny1/dj-finny-x-dj-grazie-piece-by)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-s42BKJdPaM5kvuz0-FNis7w-t500x500.jpg">](https://soundcloud.com/clarkie-901934053/makina-madness)
 
-**Artist**: djfinny1 (Darren Finlayson) 
+**Artist**: Clarkie 
 
-**Track**: Dj Finny x Dj Grazie - Piece By Piece Sample
+**Track**: Makina Madness
 
-Last updated at 12/8/2026, 3:43:35 PM
+Last updated at 12/9/2026, 6:15:13 AM
