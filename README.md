@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-aUVuboizb74tbcO7-YfiNDQ-t500x500.jpg">](https://soundcloud.com/hustletrax/andres-cueto-feresca-in-fact)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-GQSOoNMx2HGtoKiS-04SLwA-t500x500.jpg">](https://soundcloud.com/yuerixoxo/signalw-starry-law-nova?in=saxurn/sets/egged-on)
 
-**Artist**: Andres Cueto, Feresca 
+**Artist**: yueri, starry, law, nova, 1sliver 
 
-**Track**: Andres Cueto, Feresca - In Fact (Extended Mix)
+**Track**: signal(near,min)
 
-Last updated at 12/9/2026, 10:54:16 AM
+Last updated at 12/9/2026, 11:05:24 AM
