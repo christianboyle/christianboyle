@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-D0i7oHrBR0bw0xzt-XaZWmQ-t500x500.jpg">](https://soundcloud.com/ferdyn/beauty-and-a-beat-1?in=saxurn/sets/egged-on/)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-Uqj0VcBz6ZOgzY1I-fAQlrA-t500x500.jpg">](https://soundcloud.com/purityleech/iwillbehere?in=saxurn/sets/egged-on/)
 
-**Artist**: FERDYN 
+**Artist**: Purityleech 
 
-**Track**: Beauty And A Beat
+**Track**: i will be here  W/ Stylus Damage
 
-Last updated at 12/9/2026, 11:08:42 AM
+Last updated at 12/9/2026, 11:11:32 AM
