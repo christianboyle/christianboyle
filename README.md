@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-s42BKJdPaM5kvuz0-FNis7w-t500x500.jpg">](https://soundcloud.com/clarkie-901934053/makina-madness)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-PLMaiK2BUx9bsPCQ-CjhcRQ-t500x500.jpg">](https://soundcloud.com/earth-hz/hobi-jump-in)
 
-**Artist**: Clarkie 
+**Artist**: earth Hz 
 
-**Track**: Makina Madness
+**Track**: hobi - jump in
 
-Last updated at 12/9/2026, 10:31:51 AM
+Last updated at 12/9/2026, 10:32:56 AM
