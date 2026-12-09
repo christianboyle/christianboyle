@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/avatars-7NmheCbhyze4eouU-Kgablg-t500x500.jpg">](https://soundcloud.com/paul-maxwell-476935967/k-m-set-2-0-2-6)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-JTMWfIV3JiBhvNmh-T98pYQ-t500x500.jpg">](https://soundcloud.com/bastetedm/memoriesatmidnight)
 
-**Artist**: UK BOUNCE 
+**Artist**: Bastet EDM 
 
-**Track**: K & M SET - 2 0 2 6
+**Track**: MEMORIES AT MIDNIGHT
 
-Last updated at 12/9/2026, 10:34:01 AM
+Last updated at 12/9/2026, 10:35:05 AM
