@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-Uqj0VcBz6ZOgzY1I-fAQlrA-t500x500.jpg">](https://soundcloud.com/purityleech/iwillbehere?in=saxurn/sets/egged-on/)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-0nYtKXhsxepfxEPS-d0GNwA-t500x500.jpg">](https://soundcloud.com/djkyleharrison/mj31-mj31-x-kyle-harrison-do)
 
-**Artist**: Purityleech 
+**Artist**: Mj31, Kyle Harrison 
 
-**Track**: i will be here  W/ Stylus Damage
+**Track**: Mj31 - Mj31 x Kyle Harrison - Do It For The Gram
 
-Last updated at 12/9/2026, 11:11:32 AM
+Last updated at 12/9/2026, 1:49:42 PM
