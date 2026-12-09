@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-YWMdMXvgIn0xDXUG-8jx29w-t500x500.jpg">](https://soundcloud.com/bitbird/only-one?in=saxurn/sets/wind-faker)
+[<img align="left" width="100" src="https://i1.sndcdn.com/avatars-PIUHyjdeqZFHEcls-RYtDrA-t500x500.jpg">](https://soundcloud.com/jgt100/move-it-1?in=saxurn/sets/wind-faker)
 
-**Artist**: phritz, Jukaa 
+**Artist**: JGT | JUST GOOD TUNES 
 
-**Track**: Only one
+**Track**: Move It
 
-Last updated at 12/9/2026, 4:31:24 PM
+Last updated at 12/9/2026, 4:34:59 PM
