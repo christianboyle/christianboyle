@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-ejkYjPU3u0REtkjo-eOuIwA-t500x500.jpg">](https://soundcloud.com/terrabytez/daft-punk-one-more-time-3)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-Js2Fdn2BPyupLoEJ-hYFjlw-t500x500.jpg">](https://soundcloud.com/maadwest1/kaskade-crankdat-a-little-6)
 
-**Artist**: TerraBytez 
+**Artist**: MAAD WEST, Kaskade, Crankdat 
 
-**Track**: Daft Punk - One More Time (TerraBytez Corruption)
+**Track**: Kaskade & Crankdat - A Little Bit (MAAD WEST remix)
 
-Last updated at 12/10/2026, 10:00:40 AM
+Last updated at 12/10/2026, 10:52:01 AM
