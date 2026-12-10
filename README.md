@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-nby8zBpQEkgdHsya-k7GEhQ-t500x500.png">](https://soundcloud.com/crumbpitmusic/bunt-trippin-crumb-pit-remix?in=saxurn/sets/wind-faker)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-mfuHqSBfZZT3UVO5-A0gS1Q-t500x500.jpg">](https://soundcloud.com/thrml/screaming-minion-prod-01kon?in=saxurn/sets/gen-5)
 
-**Artist**: BUNT. , Crumb Pit 
+**Artist**: thrml, xona 
 
-**Track**: BUNT. , MAPEI - TRIPPIN (crumb pit remix)
+**Track**: screaming minion prod 01kon
 
-Last updated at 12/10/2026, 8:33:08 AM
+Last updated at 12/10/2026, 8:34:28 AM
