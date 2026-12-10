@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-SYpH9WX7y5xbzJm9-T0tNBw-t500x500.jpg">](https://soundcloud.com/tommymcmusic/tommy-mc-nrg-mix)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-2YJPrMdHSMIeNqip-bBVXhg-t500x500.jpg">](https://soundcloud.com/marco-herz-744144114/01-bad-beatzz-3-riddim)
 
-**Artist**: Tommy Mc 
+**Artist**: Bad Bearzz 
 
-**Track**: Tommy Mc - NRG Mix
+**Track**: Bad Beatzz 3 Riddim
 
-Last updated at 12/10/2026, 10:58:57 AM
+Last updated at 12/10/2026, 11:01:27 AM
