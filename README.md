@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-9UpNPz1EkKhIh6ht-mSW4uQ-t500x500.jpg">](https://soundcloud.com/ravelibrary123/scott-brown-techno-1)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-ejkYjPU3u0REtkjo-eOuIwA-t500x500.jpg">](https://soundcloud.com/terrabytez/daft-punk-one-more-time-3)
 
-**Artist**: Rave Library 
+**Artist**: TerraBytez 
 
-**Track**: Scott Brown - Techno Revolution (Billy Daniel Bunter & D-Zyne Mix)
+**Track**: Daft Punk - One More Time (TerraBytez Corruption)
 
-Last updated at 12/10/2026, 8:40:03 AM
+Last updated at 12/10/2026, 10:00:40 AM
