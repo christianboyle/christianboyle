@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-2YJPrMdHSMIeNqip-bBVXhg-t500x500.jpg">](https://soundcloud.com/marco-herz-744144114/01-bad-beatzz-3-riddim)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-YgJIQ1Ef1kttfkvJ-GTbgzQ-t500x500.jpg">](https://soundcloud.com/dave-hilton-501763106/full-throttle-13)
 
-**Artist**: Bad Bearzz 
+**Artist**: DJ Dave Hilton 
 
-**Track**: Bad Beatzz 3 Riddim
+**Track**: FULL THROTTLE 13
 
-Last updated at 12/10/2026, 11:01:27 AM
+Last updated at 12/11/2026, 6:30:21 AM
