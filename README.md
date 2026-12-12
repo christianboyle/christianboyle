@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-aY6GiALzallIVXxV-iSF3Tg-t500x500.jpg">](https://soundcloud.com/ravelibrary123/smith-inc-music-and-life-remix)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-9oVXmSL08YtCuzN9-ywmo8g-t500x500.jpg">](https://soundcloud.com/djainzi/dj-ainzi-better-not-waste-my)
 
-**Artist**: Rave Library 
+**Artist**: Dj Ainzi (Donk House Records) 
 
-**Track**: Smith Inc - Music And Life (Remix)
+**Track**: Dj Ainzi - Better Not Waste My Time
 
-Last updated at 12/12/2026, 2:51:45 PM
+Last updated at 12/12/2026, 2:52:50 PM
