@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-2Jr9s5JroABGWh8u-Upqgwg-t500x500.jpg">](https://soundcloud.com/dipsforall/low-dips-edit-preview)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-9oVXmSL08YtCuzN9-ywmo8g-t500x500.jpg">](https://soundcloud.com/djainzi/dj-ainzi-better-not-waste-my)
 
-**Artist**: Flo Rida, T-Pain 
+**Artist**: Dj Ainzi (Donk House Records) 
 
-**Track**: Low (DIPS Edit) *PREVIEW*
+**Track**: Dj Ainzi - Better Not Waste My Time
 
-Last updated at 12/12/2026, 3:01:16 PM
+Last updated at 12/12/2026, 3:02:26 PM
