@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-yOyXWONDJaZOg3bf-sIDeaA-t500x500.jpg">](https://soundcloud.com/hexed/911-hexed)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-JHJW7M3TfsfzlapZ-0Tr6cg-t500x500.jpg">](https://soundcloud.com/jamie-brooks-11155660/bobbo-brooksee-rock-the-bass)
 
-**Artist**: HEXED, Rockie Fresh 
+**Artist**: DJ BROOKSEE 
 
-**Track**: 911
+**Track**: Bobbo & Brooksee - Rock The Bass [Radio Edit]
 
-Last updated at 12/12/2026, 2:48:35 PM
+Last updated at 12/12/2026, 2:49:30 PM
