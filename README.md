@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-yRppXMcz9D9JUMye-G736wg-t500x500.jpg">](https://soundcloud.com/nikademismusic/the-kid-laroi-justin-bieber)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-deBitmEIGNuXIB3y-K7Y1gQ-t500x500.jpg">](https://soundcloud.com/neo_trance/mero-wet-dreams)
 
-**Artist**: Nikademis 
+**Artist**: MËRO 
 
-**Track**: THE KID LAROI, JUSTIN BIEBER - STAY (NIKADEMIS REMIX)
+**Track**: MËRO - Wet Dreams
 
-Last updated at 12/12/2026, 7:18:00 PM
+Last updated at 12/13/2026, 7:06:58 AM
