@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-xU29DpDXor3Y0yD3-zG6gOg-t500x500.jpg">](https://soundcloud.com/officialflozone/vogue)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-yYnlytFXDUsRGclr-SIhgxA-t500x500.jpg">](https://soundcloud.com/slothmuzik/cutting-crew-died-in-your-arms-sloth-deepsee-flip)
 
-**Artist**: Flozone 
+**Artist**: CUTTING CREW, SLOTH, DEEP SEE 
 
-**Track**: VOGUE
+**Track**: CUTTING CREW - DIED IN YOUR ARMS (SLOTH x DEEP SEE FLIP)
 
-Last updated at 12/14/2026, 2:33:37 PM
+Last updated at 12/14/2026, 2:36:17 PM
