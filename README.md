@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-lNxv8NxTLIBtLMDO-LJGNng-t500x500.jpg">](https://soundcloud.com/ineeduhollow/blade-bird-rmx)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-vyLwsHnnEegXUNdt-gqUh7Q-t500x500.jpg">](https://soundcloud.com/tarrondjdriftbennett/drift-let-you-down-out-now)
 
-**Artist**: ineeduhollow! 
+**Artist**: DRIFT 
 
-**Track**: blade bird rmx
+**Track**: DRIFT - LET YOU DOWN (OUT NOW)
 
-Last updated at 12/14/2026, 1:34:11 PM
+Last updated at 12/14/2026, 1:35:36 PM
