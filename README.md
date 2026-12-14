@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-vyLwsHnnEegXUNdt-gqUh7Q-t500x500.jpg">](https://soundcloud.com/tarrondjdriftbennett/drift-let-you-down-out-now)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-id2gNHNJwYaAyHuU-0X5R1Q-t500x500.jpg">](https://soundcloud.com/sosusmusic/move-dat-1)
 
-**Artist**: DRIFT 
+**Artist**: So Sus 
 
-**Track**: DRIFT - LET YOU DOWN (OUT NOW)
+**Track**: Move Dat
 
-Last updated at 12/14/2026, 1:35:36 PM
+Last updated at 12/14/2026, 1:36:36 PM
