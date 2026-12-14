@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-zkrwFC7Xl5dkWRpH-iQ1Y1Q-t500x500.jpg">](https://soundcloud.com/jordanirwin/close-my-eyes-jordan-irwin-1)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-000102074578-2o1yf0-t500x500.jpg">](https://soundcloud.com/djjoecraig/36dj-joe-craig-october-cd-2-2004)
 
-**Artist**: Jordan Irwin 
+**Artist**: djjoecraig 
 
-**Track**: Close My Eyes ( Jordan Irwin Remix )
+**Track**: 36.Dj Joe Craig - October CD 2 2004
 
-Last updated at 12/14/2026, 11:54:52 AM
+Last updated at 12/14/2026, 1:33:11 PM
