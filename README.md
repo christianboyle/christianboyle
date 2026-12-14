@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-lNxv8NxTLIBtLMDO-LJGNng-t500x500.jpg">](https://soundcloud.com/ineeduhollow/blade-bird-rmx?in=saxurn/sets/finisher/)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-2WqKjptaYxLBCT8S-3ghQpQ-t500x500.jpg">](https://soundcloud.com/future-bassnet/o-x-i-d-ancestral-echo-future?in=saxurn/sets/finisher/)
 
-**Artist**: ineeduhollow! 
+**Artist**: O.X.I.D 
 
-**Track**: blade bird rmx
+**Track**: O.X.I.D - Ancestral Echo [Future Bass Release]
 
-Last updated at 12/14/2026, 2:49:47 PM
+Last updated at 12/14/2026, 2:54:12 PM
