@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-WdNcVJ7h0K6fAgLy-yMzy0w-t500x500.jpg">](https://soundcloud.com/fallenshrine/heaven-held)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-lNxv8NxTLIBtLMDO-LJGNng-t500x500.jpg">](https://soundcloud.com/ineeduhollow/blade-bird-rmx)
 
-**Artist**: Fallen Shrine 
+**Artist**: ineeduhollow! 
 
-**Track**: heaven held
+**Track**: blade bird rmx
 
-Last updated at 12/14/2026, 1:44:41 PM
+Last updated at 12/14/2026, 1:47:21 PM
