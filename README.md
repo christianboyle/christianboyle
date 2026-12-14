@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-3F0LGC0Manxxj9Q0-84bGzw-t500x500.jpg">](https://soundcloud.com/samlaxton/sam-laxton-december-2026)
+[<img align="left" width="100" src="https://i1.sndcdn.com/avatars-RlKoAsTDjnpQbBR2-rR9Yiw-t500x500.jpg">](https://soundcloud.com/maximes-the-originals/gary-hypnotic-that-kickin-old)
 
-**Artist**: SAM LAXTON 
+**Artist**: Maximes-The Originals 
 
-**Track**: Sam Laxton | December 2026 Producer Mix | UK Hardcore
+**Track**: Gary Hypnotic - That Kickin' Old Skool Mix
 
-Last updated at 12/14/2026, 8:16:25 AM
+Last updated at 12/14/2026, 8:17:50 AM
