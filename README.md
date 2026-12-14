@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-skGb9evBKG9VM9Rt-DWXBLA-t500x500.jpg">](https://soundcloud.com/ravelibrary123/the-pied-piper-kinetic-orbital)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-WFMymOzhGiHwuK9N-iMd6IA-t500x500.jpg">](https://soundcloud.com/align_music/tate-mcrae-housewife-align)
 
-**Artist**: Rave Library 
+**Artist**: ALIGN 
 
-**Track**: The Pied Piper - Kinetic (Orbital Remix)
+**Track**: Tate McRae - Housewife (ALIGN Flip)
 
-Last updated at 12/14/2026, 2:19:37 PM
+Last updated at 12/14/2026, 2:26:37 PM
