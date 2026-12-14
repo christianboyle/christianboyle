@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-QYM1KRVzKJE2CGHi-MyO7VQ-t500x500.jpg">](https://soundcloud.com/neo_redpill/acid-storm)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-4xTTwJYKG0OzbGJY-ocIJ3A-t500x500.jpg">](https://soundcloud.com/w-a-production/club-party-house)
 
-**Artist**: NEØ 
+**Artist**: W. A. Production® 
 
-**Track**: Acid Storm
+**Track**: Club Party House | Serum 2 Presets, Drums & Melody Loops
 
-Last updated at 12/14/2026, 11:50:32 AM
+Last updated at 12/14/2026, 11:51:37 AM
