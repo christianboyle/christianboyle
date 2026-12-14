@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-D0i7oHrBR0bw0xzt-XaZWmQ-t500x500.jpg">](https://soundcloud.com/ferdyn/beauty-and-a-beat-1)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-FGt3yjMaiGS4f3Hp-r74pVA-t500x500.jpg">](https://soundcloud.com/nawtyrecords/liot-cycle?in=saxurn/sets/finisher/)
 
-**Artist**: FERDYN 
+**Artist**: Liot 
 
-**Track**: Beauty And A Beat
+**Track**: Liot - Cycle
 
-Last updated at 12/14/2026, 2:41:12 PM
+Last updated at 12/14/2026, 2:42:42 PM
