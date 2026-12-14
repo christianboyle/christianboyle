@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-2WqKjptaYxLBCT8S-3ghQpQ-t500x500.jpg">](https://soundcloud.com/future-bassnet/o-x-i-d-ancestral-echo-future)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-O2lzJO2AXZyMmgX1-QSv6Bw-t500x500.jpg">](https://soundcloud.com/novascotia/nova-scotia-she-break)
 
-**Artist**: O.X.I.D 
+**Artist**: Nova Scotia 
 
-**Track**: O.X.I.D - Ancestral Echo [Future Bass Release]
+**Track**: Nova Scotia - She Break
 
-Last updated at 12/14/2026, 1:50:37 PM
+Last updated at 12/14/2026, 1:55:12 PM
