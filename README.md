@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-id2gNHNJwYaAyHuU-0X5R1Q-t500x500.jpg">](https://soundcloud.com/sosusmusic/move-dat-1)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-ZetDjRrwQryjyM97-EOFQkg-t500x500.jpg">](https://soundcloud.com/gurowaka/2o26)
 
-**Artist**: So Sus 
+**Artist**: gurowaka 
 
-**Track**: Move Dat
+**Track**: my26🎂
 
-Last updated at 12/14/2026, 1:36:36 PM
+Last updated at 12/14/2026, 1:37:41 PM
