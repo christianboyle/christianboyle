@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-0nYtKXhsxepfxEPS-d0GNwA-t500x500.jpg">](https://soundcloud.com/djkyleharrison/mj31-mj31-x-kyle-harrison-do)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-D0i7oHrBR0bw0xzt-XaZWmQ-t500x500.jpg">](https://soundcloud.com/ferdyn/beauty-and-a-beat-1)
 
-**Artist**: Mj31, Kyle Harrison 
+**Artist**: FERDYN 
 
-**Track**: Mj31 - Mj31 x Kyle Harrison - Do It For The Gram
+**Track**: Beauty And A Beat
 
-Last updated at 12/14/2026, 2:39:07 PM
+Last updated at 12/14/2026, 2:41:12 PM
