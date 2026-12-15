@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-O2lzJO2AXZyMmgX1-QSv6Bw-t500x500.jpg">](https://soundcloud.com/novascotia/nova-scotia-she-break?in=saxurn/sets/finisher/)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-xU29DpDXor3Y0yD3-zG6gOg-t500x500.jpg">](https://soundcloud.com/officialflozone/vogue)
 
-**Artist**: Nova Scotia 
+**Artist**: Flozone 
 
-**Track**: Nova Scotia - She Break
+**Track**: VOGUE
 
-Last updated at 12/14/2026, 2:58:52 PM
+Last updated at 12/15/2026, 6:18:58 AM
