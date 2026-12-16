@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-2Yu9irZdGvOtlP1Y-TH2zXw-t500x500.jpg">](https://soundcloud.com/s1ck2k/extermination)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-Vpxxtk8BWX9jgAyk-6zEkLw-t500x500.jpg">](https://soundcloud.com/speckz_yeetz/speckz-wobble-it)
 
-**Artist**: s1ck, 1crusafix, slash, minok0, cr1sis, myloy 
+**Artist**: SPECKZ 
 
-**Track**: extermination╰‿╯w/ team
+**Track**: SPECKZ - WOBBLE IT
 
-Last updated at 12/16/2026, 5:37:33 PM
+Last updated at 12/16/2026, 5:38:38 PM
