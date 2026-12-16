@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-VnA1jYnNFOmpiw14-Oe3p0w-t500x500.jpg">](https://soundcloud.com/c0ncernn/sex)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-id2gNHNJwYaAyHuU-0X5R1Q-t500x500.jpg">](https://soundcloud.com/sosusmusic/move-dat-1)
 
-**Artist**: leroy 
+**Artist**: So Sus 
 
-**Track**: sex
+**Track**: Move Dat
 
-Last updated at 12/16/2026, 8:33:22 AM
+Last updated at 12/16/2026, 8:36:22 AM
