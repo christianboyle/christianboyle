@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-AYYV4i2y2oCUyOej-Nk6R9Q-t500x500.jpg">](https://soundcloud.com/hardcoreenergy/oram-werk-it?in=hardcoreenergy/sets/oram-whos-in-the-place)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-MSzawJUXVtSNgwRX-eWQpFg-t500x500.jpg">](https://soundcloud.com/user-318771271-928261520/dj-pleasure-2026-production)
 
-**Artist**: Hardcore Energy 
+**Artist**: DJ Pleasure 
 
-**Track**: Oram - Werk It
+**Track**: DJ PLEASURE 2026 Production set PT. 1
 
-Last updated at 12/16/2026, 8:38:27 AM
+Last updated at 12/16/2026, 3:27:41 PM
