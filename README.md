@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-Rl20QzdGimu8fO9l-IIZIrw-t500x500.jpg">](https://soundcloud.com/lespaysbassradio/lpb094)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-Earm8uAi1pctpT4T-UEgayA-t500x500.jpg">](https://soundcloud.com/synthetikproductions/synthetik-fader-rollercoaster)
 
-**Artist**: Les Pays Bass Radio 
+**Artist**: Synthetik (Monta Musica) 
 
-**Track**: Bassjackers presents Les Pays Bass Radio 094
+**Track**: Synthetik & Fader - Rollercoaster
 
-Last updated at 12/16/2026, 6:20:11 AM
+Last updated at 12/16/2026, 8:22:07 AM
