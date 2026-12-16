@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-MSzawJUXVtSNgwRX-eWQpFg-t500x500.jpg">](https://soundcloud.com/user-318771271-928261520/dj-pleasure-2026-production)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-shvjnFs2oFVkw7pj-pXrRwg-t500x500.png">](https://soundcloud.com/s3rl/hunger-for-your-heart)
 
-**Artist**: DJ Pleasure 
+**Artist**: S3RL, IgikoPop, IC3MANIA 
 
-**Track**: DJ PLEASURE 2026 Production set PT. 1
+**Track**: Hunger For Your Heart
 
-Last updated at 12/16/2026, 4:25:18 PM
+Last updated at 12/16/2026, 4:26:33 PM
