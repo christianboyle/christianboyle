@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-Earm8uAi1pctpT4T-UEgayA-t500x500.jpg">](https://soundcloud.com/synthetikproductions/synthetik-fader-rollercoaster)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-yOyXWONDJaZOg3bf-sIDeaA-t500x500.jpg">](https://soundcloud.com/hexed/lifestyle)
 
-**Artist**: Synthetik (Monta Musica) 
+**Artist**: HEXED, Rockie Fresh 
 
-**Track**: Synthetik & Fader - Rollercoaster
+**Track**: LIFESTYLE
 
-Last updated at 12/16/2026, 8:22:07 AM
+Last updated at 12/16/2026, 8:29:52 AM
