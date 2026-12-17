@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-WFMymOzhGiHwuK9N-iMd6IA-t500x500.jpg">](https://soundcloud.com/align_music/tate-mcrae-housewife-align?in=saxurn/sets/finisher/)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-YVjhVmdzXV7Ez0gg-IB28hA-t500x500.jpg">](https://soundcloud.com/djainzi/dj-ainzi-baby-cakes?in=saxurn/sets/finisher/)
 
-**Artist**: ALIGN 
+**Artist**: Dj Ainzi (Donk House Records) 
 
-**Track**: Tate McRae - Housewife (ALIGN Flip)
+**Track**: Dj Ainzi - Baby Cakes
 
-Last updated at 12/17/2026, 3:51:49 PM
+Last updated at 12/17/2026, 3:54:24 PM
