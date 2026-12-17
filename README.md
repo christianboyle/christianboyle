@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-2Yu9irZdGvOtlP1Y-TH2zXw-t500x500.jpg">](https://soundcloud.com/s1ck2k/extermination?in=saxurn/sets/finisher/)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-FGt3yjMaiGS4f3Hp-r74pVA-t500x500.jpg">](https://soundcloud.com/nawtyrecords/liot-cycle?in=saxurn/sets/finisher/)
 
-**Artist**: s1ck, 1crusafix, slash, minok0, cr1sis, myloy 
+**Artist**: Liot 
 
-**Track**: extermination╰‿╯w/ team
+**Track**: Liot - Cycle
 
-Last updated at 12/17/2026, 3:31:44 PM
+Last updated at 12/17/2026, 3:34:49 PM
