@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-Vpxxtk8BWX9jgAyk-6zEkLw-t500x500.jpg">](https://soundcloud.com/speckz_yeetz/speckz-wobble-it)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-03pbtzlv6vyKyuXT-6XyFsw-t500x500.jpg">](https://soundcloud.com/s3rl/s3rl-post-ultimately-presents)
 
-**Artist**: SPECKZ 
+**Artist**: S3RL 
 
-**Track**: SPECKZ - WOBBLE IT
+**Track**: S3RL Post-Ultimately Presents
 
-Last updated at 12/16/2026, 5:38:38 PM
+Last updated at 12/17/2026, 8:00:22 AM
