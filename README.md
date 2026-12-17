@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-2WqKjptaYxLBCT8S-3ghQpQ-t500x500.jpg">](https://soundcloud.com/future-bassnet/o-x-i-d-ancestral-echo-future)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-FGt3yjMaiGS4f3Hp-r74pVA-t500x500.jpg">](https://soundcloud.com/nawtyrecords/liot-cycle?in=saxurn/sets/finisher/)
 
-**Artist**: O.X.I.D 
+**Artist**: Liot 
 
-**Track**: O.X.I.D - Ancestral Echo [Future Bass Release]
+**Track**: Liot - Cycle
 
-Last updated at 12/17/2026, 3:29:37 PM
+Last updated at 12/17/2026, 3:30:42 PM
