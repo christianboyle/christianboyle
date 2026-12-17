@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-lNxv8NxTLIBtLMDO-LJGNng-t500x500.jpg">](https://soundcloud.com/ineeduhollow/blade-bird-rmx?in=saxurn/sets/finisher/)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-O2lzJO2AXZyMmgX1-QSv6Bw-t500x500.jpg">](https://soundcloud.com/novascotia/nova-scotia-she-break?in=saxurn/sets/finisher/)
 
-**Artist**: ineeduhollow! 
+**Artist**: Nova Scotia 
 
-**Track**: blade bird rmx
+**Track**: Nova Scotia - She Break
 
-Last updated at 12/17/2026, 3:41:49 PM
+Last updated at 12/17/2026, 3:45:04 PM
