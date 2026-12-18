@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-wv8ofsXkAw7vEobf-w8Rc9g-t500x500.png">](https://soundcloud.com/djgarymc/gary-mc-escocia-makina-live-11)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-FGt3yjMaiGS4f3Hp-r74pVA-t500x500.jpg">](https://soundcloud.com/nawtyrecords/liot-cycle)
 
-**Artist**: Dj Gary MC 
+**Artist**: Liot 
 
-**Track**: GARY MC @ Escocia Makina LIVE 11-12-26
+**Track**: Liot - Cycle
 
-Last updated at 12/18/2026, 8:43:40 AM
+Last updated at 12/18/2026, 3:07:14 PM
