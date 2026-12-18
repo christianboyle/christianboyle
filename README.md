@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-FGt3yjMaiGS4f3Hp-r74pVA-t500x500.jpg">](https://soundcloud.com/nawtyrecords/liot-cycle)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-aSZte01QuaSgVfMU-JpTRmA-t500x500.jpg">](https://soundcloud.com/ravelibrary123/dna-euphoric-state)
 
-**Artist**: Liot 
+**Artist**: Rave Library 
 
-**Track**: Liot - Cycle
+**Track**: DNA - Euphoric State
 
-Last updated at 12/18/2026, 3:07:14 PM
+Last updated at 12/18/2026, 5:27:15 PM
