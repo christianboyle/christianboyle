@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-8ozSpDaSrHLq6MzY-SRTFPQ-t500x500.jpg">](https://soundcloud.com/dredlokmusic/daddy-yankee-gasolina-dredlok)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-G8mOJwWmUvTZI9Da-2AYtQA-t500x500.jpg">](https://soundcloud.com/ryan-vinyard/avicii-vs-nicky-romero-i-could)
 
-**Artist**: Dredlok 
+**Artist**: MTEK ✅ 
 
-**Track**: Daddy Yankee - Gasolina (Dredlok Remix)
+**Track**: AVICII VS NICKY ROMERO - I COULD BE THE ONE ( MTEK REMIX ) UK HARDCORE
 
-Last updated at 12/18/2026, 8:39:49 AM
+Last updated at 12/18/2026, 8:41:05 AM
