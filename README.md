@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-oWYPddGPbLGeyCI7-6KrmLA-t500x500.jpg">](https://soundcloud.com/itsgallium/stompamania)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-deBitmEIGNuXIB3y-K7Y1gQ-t500x500.jpg">](https://soundcloud.com/neo_trance/mero-wet-dreams)
 
-**Artist**: GALLIUM, OZZTIN 
+**Artist**: MËRO 
 
-**Track**: Stompamania
+**Track**: MËRO - Wet Dreams
 
-Last updated at 12/17/2026, 4:05:54 PM
+Last updated at 12/18/2026, 6:12:51 AM
