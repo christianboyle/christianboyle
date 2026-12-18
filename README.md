@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-aItwCyIVuDg2g0Cs-8sKVmg-t500x500.jpg">](https://soundcloud.com/radicall/b-heavenly-harmony?in=radicall/sets/nostalgia1-10-vinyl)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-UAnVsu42CXSedd9D-qTKmMQ-t500x500.jpg">](https://soundcloud.com/radicall/radicall-willow-street-in-da)
 
 **Artist**: Radicall 
 
-**Track**: NOSTALGIA1 - B. Heavenly Harmony
+**Track**: Radicall - Willow Street In Da Mix Vol.1
 
-Last updated at 12/18/2026, 5:45:43 PM
+Last updated at 12/18/2026, 5:47:08 PM
