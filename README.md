@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-G8mOJwWmUvTZI9Da-2AYtQA-t500x500.jpg">](https://soundcloud.com/ryan-vinyard/avicii-vs-nicky-romero-i-could)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-wv8ofsXkAw7vEobf-w8Rc9g-t500x500.png">](https://soundcloud.com/djgarymc/gary-mc-escocia-makina-live-11)
 
-**Artist**: MTEK ✅ 
+**Artist**: Dj Gary MC 
 
-**Track**: AVICII VS NICKY ROMERO - I COULD BE THE ONE ( MTEK REMIX ) UK HARDCORE
+**Track**: GARY MC @ Escocia Makina LIVE 11-12-26
 
-Last updated at 12/18/2026, 8:41:05 AM
+Last updated at 12/18/2026, 8:43:40 AM
