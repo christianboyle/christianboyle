@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-UAnVsu42CXSedd9D-qTKmMQ-t500x500.jpg">](https://soundcloud.com/radicall/radicall-willow-street-in-da)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-fsRAeo6NpaFe9cyT-DkzWhw-t500x500.jpg">](https://soundcloud.com/user-668791245/dj-clevy-x-santa-mix-2026)
 
-**Artist**: Radicall 
+**Artist**: DJ CLEVY 
 
-**Track**: Radicall - Willow Street In Da Mix Vol.1
+**Track**: Dj Clevy - December mix 2026 (last mix of the year) 🎅🏻 🔊 Makina/Gbx 🏴󠁧󠁢󠁳󠁣󠁴󠁿 🏴󠁧󠁢󠁥󠁮󠁧󠁿 🇮🇪 🏴󠁧󠁢󠁷󠁬󠁳󠁿 🌎
 
-Last updated at 12/18/2026, 5:47:08 PM
+Last updated at 12/19/2026, 8:58:20 AM
