@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-fsRAeo6NpaFe9cyT-DkzWhw-t500x500.jpg">](https://soundcloud.com/user-668791245/dj-clevy-x-santa-mix-2026)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-03pbtzlv6vyKyuXT-6XyFsw-t500x500.jpg">](https://soundcloud.com/s3rl/s3rl-post-ultimately-presents)
 
-**Artist**: DJ CLEVY 
+**Artist**: S3RL 
 
-**Track**: Dj Clevy - December mix 2026 (last mix of the year) 🎅🏻 🔊 Makina/Gbx 🏴󠁧󠁢󠁳󠁣󠁴󠁿 🏴󠁧󠁢󠁥󠁮󠁧󠁿 🇮🇪 🏴󠁧󠁢󠁷󠁬󠁳󠁿 🌎
+**Track**: S3RL Post-Ultimately Presents
 
-Last updated at 12/19/2026, 8:58:20 AM
+Last updated at 12/19/2026, 5:30:08 PM
