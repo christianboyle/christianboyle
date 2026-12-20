@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-k48lhzcXh2dUzwhr-rAGRVQ-t500x500.jpg">](https://soundcloud.com/lisahigham81/yes-ii-for-you)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-zgu52MzE50Vwcvhk-qqAClA-t500x500.jpg">](https://soundcloud.com/officialb2s/geck-o-nature-rythm-decibel-outdoor-2026)
 
-**Artist**: Yes ii  
+**Artist**: Geck-o 
 
-**Track**: Yes ii - For You(sample) 🔥🔥
+**Track**: Geck-o pres. Nature's Rythm | Decibel outdoor 2026 | Saturday | Area 01
 
-Last updated at 12/20/2026, 8:42:16 AM
+Last updated at 12/20/2026, 3:49:39 PM
