@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-yKdw6tcgxrYir4kJ-e67z6Q-t500x500.jpg">](https://soundcloud.com/kavaltunes/10-year-showcase)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-Sf3pqzNxPNz43nuv-aNJEYA-t500x500.jpg">](https://soundcloud.com/lukewave-official/365-rmx)
 
-**Artist**: Kaval 
+**Artist**: Sampagne, Luke Wave 
 
-**Track**: Kaval 10 Year Showcase
+**Track**: 365 (Luke Wave Remix)
 
-Last updated at 12/20/2026, 8:17:36 AM
+Last updated at 12/20/2026, 8:19:21 AM
