@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-StaZo5vuHR7lAaY2-nJeSFQ-t500x500.jpg">](https://soundcloud.com/deadlyft/pwtb)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-yKdw6tcgxrYir4kJ-e67z6Q-t500x500.jpg">](https://soundcloud.com/kavaltunes/10-year-showcase)
 
-**Artist**: DEADLYFT 
+**Artist**: Kaval 
 
-**Track**: PARTY WITH THE BOYS (DEADLYFT REMIX)
+**Track**: Kaval 10 Year Showcase
 
-Last updated at 12/20/2026, 8:14:11 AM
+Last updated at 12/20/2026, 8:17:36 AM
