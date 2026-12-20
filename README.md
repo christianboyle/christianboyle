@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-ic6cRxD0iMNeSZ4b-psrxsw-t500x500.jpg">](https://soundcloud.com/footwork-jungle/premiere-dj-adhd-carpainter)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-hxWDWsHzxQyIKSyl-FJeJrg-t500x500.jpg">](https://soundcloud.com/tsunamimusicx/obsessed)
 
-**Artist**: THE FOOTWORK JUNGLE 
+**Artist**: Tsu Nami 
 
-**Track**: [PREMIERE]  DJ ADHD + CARPAINTER - PULL UP  (99CTS RCRDS)
+**Track**: Obsessed
 
-Last updated at 12/20/2026, 8:09:56 AM
+Last updated at 12/20/2026, 8:11:26 AM
