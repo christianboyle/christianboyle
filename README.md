@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-UAnVsu42CXSedd9D-qTKmMQ-t500x500.jpg">](https://soundcloud.com/radicall/radicall-willow-street-in-da)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-yOMjT2ylBDnIPbJO-YAOXOw-t500x500.jpg">](https://soundcloud.com/badmedicrecords/callen-x-dialyup-mechdeath-5)
 
-**Artist**: Radicall 
+**Artist**: Bad Medic Records 
 
-**Track**: Radicall - Willow Street In Da Mix Vol.1
+**Track**: CALLEN x DIALYUP - Mechdeath
 
-Last updated at 12/20/2026, 6:20:53 AM
+Last updated at 12/20/2026, 8:07:46 AM
