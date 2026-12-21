@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-57SaXUr6nN1H5mvF-1PjIQw-t500x500.jpg">](https://soundcloud.com/cairen-boyle/sparkos-cairen-boyle-more-than)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-StaZo5vuHR7lAaY2-nJeSFQ-t500x500.jpg">](https://soundcloud.com/deadlyft/pwtb)
 
-**Artist**: CairenBoyle_DJ 
+**Artist**: DEADLYFT 
 
-**Track**: Sparkos & Cairen Boyle - more than words
+**Track**: PARTY WITH THE BOYS (DEADLYFT REMIX)
 
-Last updated at 12/21/2026, 11:47:44 AM
+Last updated at 12/21/2026, 4:49:20 PM
