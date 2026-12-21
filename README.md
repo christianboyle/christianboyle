@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-KykWYsAGHczfM16j-MgRFbA-t500x500.png">](https://soundcloud.com/basstrick/victorylap7)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-2Yu9irZdGvOtlP1Y-TH2zXw-t500x500.jpg">](https://soundcloud.com/s1ck2k/extermination)
 
-**Artist**: Basstrick 
+**Artist**: s1ck, 1crusafix, slash santana, minok0, cr1sis, myloy 
 
-**Track**: Fred Again, Plaqueboy Max, Skepta, Hanumankind - Victory Lap  (Basstrick Remix)
+**Track**: extermination╰‿╯w/ team
 
-Last updated at 12/21/2026, 5:00:30 PM
+Last updated at 12/21/2026, 5:03:15 PM
