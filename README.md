@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-Sf3pqzNxPNz43nuv-aNJEYA-t500x500.jpg">](https://soundcloud.com/lukewave-official/365-rmx)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-20veS4zYhPK4cO6u-CkAaeg-t500x500.jpg">](https://soundcloud.com/candyflip030/five-more-hours-edit-4times4-x)
 
-**Artist**: Sampagne, Luke Wave 
+**Artist**: candyrecords030 
 
-**Track**: 365 (Luke Wave Remix)
+**Track**: Five More Hours Edit -  4times4 x Schellmann
 
-Last updated at 12/21/2026, 5:06:25 PM
+Last updated at 12/21/2026, 5:10:05 PM
