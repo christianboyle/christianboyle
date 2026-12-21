@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-zgu52MzE50Vwcvhk-qqAClA-t500x500.jpg">](https://soundcloud.com/officialb2s/geck-o-nature-rythm-decibel-outdoor-2026)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-O2lzJO2AXZyMmgX1-QSv6Bw-t500x500.jpg">](https://soundcloud.com/novascotia/nova-scotia-she-break)
 
-**Artist**: Geck-o 
+**Artist**: Nova Scotia 
 
-**Track**: Geck-o pres. Nature's Rythm | Decibel outdoor 2026 | Saturday | Area 01
+**Track**: Nova Scotia - She Break
 
-Last updated at 12/20/2026, 3:49:39 PM
+Last updated at 12/21/2026, 6:04:51 AM
