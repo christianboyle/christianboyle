@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-20veS4zYhPK4cO6u-CkAaeg-t500x500.jpg">](https://soundcloud.com/candyflip030/five-more-hours-edit-4times4-x)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-03pbtzlv6vyKyuXT-6XyFsw-t500x500.jpg">](https://soundcloud.com/s3rl/s3rl-post-ultimately-presents)
 
-**Artist**: candyrecords030 
+**Artist**: S3RL 
 
-**Track**: Five More Hours Edit -  4times4 x Schellmann
+**Track**: S3RL Post-Ultimately Presents
 
-Last updated at 12/21/2026, 5:10:05 PM
+Last updated at 12/21/2026, 5:14:50 PM
