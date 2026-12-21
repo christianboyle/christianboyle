@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-1nj9DX5tV2chdkWz-B7P5fg-t500x500.png">](https://soundcloud.com/user-415548850/gatecrasher-ix)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-57SaXUr6nN1H5mvF-1PjIQw-t500x500.jpg">](https://soundcloud.com/cairen-boyle/sparkos-cairen-boyle-more-than)
 
-**Artist**: Dj Ganty 
+**Artist**: CairenBoyle_DJ 
 
-**Track**: Gatecrasher IX
+**Track**: Sparkos & Cairen Boyle - more than words
 
-Last updated at 12/21/2026, 11:01:15 AM
+Last updated at 12/21/2026, 11:47:44 AM
