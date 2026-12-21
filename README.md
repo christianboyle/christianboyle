@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-2Yu9irZdGvOtlP1Y-TH2zXw-t500x500.jpg">](https://soundcloud.com/s1ck2k/extermination)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-Sf3pqzNxPNz43nuv-aNJEYA-t500x500.jpg">](https://soundcloud.com/lukewave-official/365-rmx)
 
-**Artist**: s1ck, 1crusafix, slash santana, minok0, cr1sis, myloy 
+**Artist**: Sampagne, Luke Wave 
 
-**Track**: extermination╰‿╯w/ team
+**Track**: 365 (Luke Wave Remix)
 
-Last updated at 12/21/2026, 5:03:15 PM
+Last updated at 12/21/2026, 5:06:25 PM
