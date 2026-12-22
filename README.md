@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-KjZ2OVGhHwRuR0zX-oekqDg-t500x500.jpg">](https://soundcloud.com/w-a-production/jump-up-drum-bass)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-y5aILSYFy3moqty3-BzBDvA-t500x500.jpg">](https://soundcloud.com/djjoecraig/59-dj-joe-craig-bounce-mix)
 
-**Artist**: W. A. Production® 
+**Artist**: djjoecraig 
 
-**Track**: Jum Up Drum & Bass |  Serum 2 Presets, Drums & Bass Loops
+**Track**: 59.Dj Joe Craig - Bounce Mix (February 2006)
 
-Last updated at 12/22/2026, 9:18:12 AM
+Last updated at 12/22/2026, 9:19:42 AM
