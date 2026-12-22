@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-MevjDL4XzQtD3YlH-mPkBmQ-t500x500.jpg">](https://soundcloud.com/dj-outburst/slapin-sounds-promo-mix)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-A41arIOVP65ryqJ4-6ytv5w-t500x500.jpg">](https://soundcloud.com/kennasteven1980/dj-finny-x-hard-hooks-be-the)
 
-**Artist**: Outburst 
+**Artist**: KLUBB EFEKT / SECTION 18 / RISKIT / KODE 4 
 
-**Track**: Outburst - Slapin South ! Get Your March On Promo Mix
+**Track**: Dj Finny x Hard Hooks - Be The One
 
-Last updated at 12/22/2026, 6:16:04 AM
+Last updated at 12/22/2026, 8:56:57 AM
