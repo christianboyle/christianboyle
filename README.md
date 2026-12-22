@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-y5aILSYFy3moqty3-BzBDvA-t500x500.jpg">](https://soundcloud.com/djjoecraig/59-dj-joe-craig-bounce-mix)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-bYV1Yktk8zLdyW2p-uJD3Ag-t500x500.jpg">](https://soundcloud.com/djezc/hardcore-will-never-die)
 
-**Artist**: djjoecraig 
+**Artist**: Dj EZC 
 
-**Track**: 59.Dj Joe Craig - Bounce Mix (February 2006)
+**Track**: Hardcore Will Never Die Episode 500 Fracus & Darwin
 
-Last updated at 12/22/2026, 9:19:42 AM
+Last updated at 12/22/2026, 3:01:38 PM
