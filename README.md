@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-A41arIOVP65ryqJ4-6ytv5w-t500x500.jpg">](https://soundcloud.com/kennasteven1980/dj-finny-x-hard-hooks-be-the)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-9yLve09SGB60sQa1-1TJyYQ-t500x500.jpg">](https://soundcloud.com/pitchbend27/ingados-just-dance)
 
-**Artist**: KLUBB EFEKT / SECTION 18 / RISKIT / KODE 4 
+**Artist**: Pitch Bend 
 
-**Track**: Dj Finny x Hard Hooks - Be The One
+**Track**: INGADOS - Just Dance (2026 Edit)
 
-Last updated at 12/22/2026, 8:56:57 AM
+Last updated at 12/22/2026, 8:59:22 AM
