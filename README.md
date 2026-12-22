@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-9yLve09SGB60sQa1-1TJyYQ-t500x500.jpg">](https://soundcloud.com/pitchbend27/ingados-just-dance)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-MBMIPYsh69fyZ920-9fIEYg-t500x500.jpg">](https://soundcloud.com/chainsawhuey/plague)
 
-**Artist**: Pitch Bend 
+**Artist**: Chain$aw Huey 
 
-**Track**: INGADOS - Just Dance (2026 Edit)
+**Track**: PLAGUE [PROD KESO]
 
-Last updated at 12/22/2026, 8:59:22 AM
+Last updated at 12/22/2026, 9:01:42 AM
