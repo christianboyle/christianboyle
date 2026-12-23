@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-9VAy8aZtyPlSYQvH-RxjiHg-t500x500.png">](https://soundcloud.com/shapestv/shapes-guest-mix-054)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-lNxv8NxTLIBtLMDO-LJGNng-t500x500.jpg">](https://soundcloud.com/ineeduhollow/blade-bird-rmx)
 
-**Artist**: radiatelove 
+**Artist**: ineeduhollow! 
 
-**Track**: Shapes. Guest Mix 054 // radiatelove
+**Track**: blade bird rmx
 
-Last updated at 12/22/2026, 4:19:51 PM
+Last updated at 12/23/2026, 12:22:45 PM
