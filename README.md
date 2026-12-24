@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-WMUEyENRo5tHYyA0-JR9RXg-t500x500.jpg">](https://soundcloud.com/djrikshaw/bouncd93)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-TIddxXpDhak0UOIf-35Zesg-t500x500.jpg">](https://soundcloud.com/user-415548850/slammin-vaginyl)
 
-**Artist**: Rik Shaw 
+**Artist**: Dj Ganty 
 
-**Track**: BOUNC'D (Ninety Three) **FREE DOWNLOAD**
+**Track**: Slammin' Vaginyl
 
-Last updated at 12/24/2026, 9:54:34 AM
+Last updated at 12/24/2026, 2:28:44 PM
