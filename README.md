@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-TIddxXpDhak0UOIf-35Zesg-t500x500.jpg">](https://soundcloud.com/user-415548850/slammin-vaginyl)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-C0Xxls3UMzSK1nfE-Ddioqg-t500x500.jpg">](https://soundcloud.com/user-723362948/the-best-of-techno-2026)
 
-**Artist**: Dj Ganty 
+**Artist**: Milsan 
 
-**Track**: Slammin' Vaginyl
+**Track**: The Best of Techno 2026
 
-Last updated at 12/24/2026, 2:28:44 PM
+Last updated at 12/25/2026, 6:12:33 AM
