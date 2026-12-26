@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-RnhbyQZtxY3C8ffy-l2qxzA-t500x500.jpg">](https://soundcloud.com/cltxx/cltx-heartbrok3n-rorganic)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-JL0n9GiaPvzJ3swk-JWWOIA-t500x500.jpg">](https://soundcloud.com/steviesteak/zomerfestival-set)
 
-**Artist**: CLTX 
+**Artist**: T3KNA 
 
-**Track**: CLTX - HEARTBROK3N (RORGANIC Remix)
+**Track**: ZOMERFESTIVAL SET
 
-Last updated at 12/25/2026, 4:16:36 PM
+Last updated at 12/25/2026, 6:09:48 PM
