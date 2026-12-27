@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-KyF4lXiAvLXoPHpW-syln9A-t500x500.jpg">](https://soundcloud.com/chrisboom_dj/taylor-swift-love-story-chris)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-vMPbdaCEifLByzwR-NpFKMA-t500x500.jpg">](https://soundcloud.com/ravelibrary123/eugenix-the-lid-artcore-mix)
 
-**Artist**: ChrisBoom_Dj, Taylor swift 
+**Artist**: Rave Library 
 
-**Track**: Taylor Swift - Love Story (Chris Boom Hypertechno Remix).mp3
+**Track**: Eugenix - The Lid (Artcore Mix)
 
-Last updated at 12/27/2026, 2:29:46 PM
+Last updated at 12/27/2026, 2:30:46 PM
