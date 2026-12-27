@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-CD4cFyOmaKjgvutz-LO97Rg-t500x500.jpg">](https://soundcloud.com/kennasteven1980/taz-dont-say-it-enough)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-KyF4lXiAvLXoPHpW-syln9A-t500x500.jpg">](https://soundcloud.com/chrisboom_dj/taylor-swift-love-story-chris)
 
-**Artist**: KLUBB EFEKT / SECTION 18 / RISKIT / KODE 4 
+**Artist**: ChrisBoom_Dj, Taylor swift 
 
-**Track**: Taz - Don't Say It Enough
+**Track**: Taylor Swift - Love Story (Chris Boom Hypertechno Remix).mp3
 
-Last updated at 12/27/2026, 2:28:36 PM
+Last updated at 12/27/2026, 2:29:46 PM
