@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-GQSOoNMx2HGtoKiS-04SLwA-t500x500.jpg">](https://soundcloud.com/yuerixoxo/signalw-starry-law-nova)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-zny0MzSxgwGvYg47-hiNvGg-t500x500.jpg">](https://soundcloud.com/sentrisounds/ten-sentri-remix-4-mp3)
 
-**Artist**: yueri, starry, law, nova, 1sliver 
+**Artist**: SENTRI {{GOONERZ}} 
 
-**Track**: signal(near,min)
+**Track**: NO NO HARU (SENTRI REMIX)
 
-Last updated at 12/27/2026, 7:21:17 AM
+Last updated at 12/27/2026, 2:27:36 PM
