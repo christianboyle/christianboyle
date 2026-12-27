@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-RnhbyQZtxY3C8ffy-l2qxzA-t500x500.jpg">](https://soundcloud.com/cltxx/cltx-heartbrok3n-rorganic)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-GQSOoNMx2HGtoKiS-04SLwA-t500x500.jpg">](https://soundcloud.com/yuerixoxo/signalw-starry-law-nova)
 
-**Artist**: CLTX 
+**Artist**: yueri, starry, law, nova, 1sliver 
 
-**Track**: CLTX - HEARTBROK3N (RORGANIC Remix)
+**Track**: signal(near,min)
 
-Last updated at 12/26/2026, 7:37:56 AM
+Last updated at 12/27/2026, 7:21:17 AM
