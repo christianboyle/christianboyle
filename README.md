@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-VLG9kNrVkAZE8sNy-AnuBJg-t500x500.jpg">](https://soundcloud.com/natepattaz/agent-blue-i-wanna-be-makina)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-RTlj09EgDyVFw3zZ-1NGfDw-t500x500.jpg">](https://soundcloud.com/benoit-prada/this-is-the-groove-697520929)
 
-**Artist**: Agent Blue | Mad Trax | Makina Arena 
+**Artist**: B-Prada 
 
-**Track**: Agent Blue - I Wanna Be | Makina
+**Track**: This Is The Groove Radio Show Best Of 2026
 
-Last updated at 12/27/2026, 2:33:56 PM
+Last updated at 12/27/2026, 3:04:53 PM
