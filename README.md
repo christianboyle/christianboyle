@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-CECREF42nYgaB0t9-IJkBNw-t500x500.png">](https://soundcloud.com/kevin-mcgill-949477615/rec-2026-12-22)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-vgm6SFfkgOuRRVq3-53sdHQ-t500x500.jpg">](https://soundcloud.com/2tdmusic/rich-boi-1)
 
-**Artist**: DJKEVMC 
+**Artist**: 2TD 
 
-**Track**: Merry Xmas (Thank U For Ur Support)
+**Track**: RICH BOI
 
-Last updated at 12/28/2026, 9:21:04 AM
+Last updated at 12/28/2026, 9:22:34 AM
