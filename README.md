@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-Xp4jKrmLgAs2MZ85-3Qu7lA-t500x500.jpg">](https://soundcloud.com/micky-deighton/jgs-intent-really-dont-care)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-X5ZBBYuzHlgVY8Bz-VJ1UrA-t500x500.jpg">](https://soundcloud.com/djwoody2019/club-anthems-26-12-26)
 
-**Artist**: JGS, INTENT 
+**Artist**: djwoody2019 
 
-**Track**: JGS & INTENT - Really Dont Care (Sample)
+**Track**: CLUB ANTHEMS 26-12-26
 
-Last updated at 12/28/2026, 9:16:49 AM
+Last updated at 12/28/2026, 9:19:54 AM
