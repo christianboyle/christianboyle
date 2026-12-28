@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-vgm6SFfkgOuRRVq3-53sdHQ-t500x500.jpg">](https://soundcloud.com/2tdmusic/rich-boi-1)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-uFMCLKtBRIXc6bkH-N2ihUA-t500x500.jpg">](https://soundcloud.com/wayveofficial/wayve-world-2027)
 
-**Artist**: 2TD 
+**Artist**: WAYVE 
 
-**Track**: RICH BOI
+**Track**: WAYVE WORLD 2027
 
-Last updated at 12/28/2026, 9:22:34 AM
+Last updated at 12/28/2026, 2:33:33 PM
