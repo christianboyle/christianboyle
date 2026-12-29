@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-hfehg0RaIKQO8rDm-OlFAcg-t500x500.jpg">](https://soundcloud.com/stratisbambam/des-vs-inf3rnus-v-4-0)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-h0lZSudpyuyfcMmV-YnC0Ag-t500x500.jpg">](https://soundcloud.com/ldcradioleeds/humpday-thumpers-693088401)
 
-**Artist**: INF3RNUS & DJ Des 
+**Artist**: LDC Radio 
 
-**Track**: Des vs INF3RNUS v 4.0
+**Track**: Humpday Thumpers (General Bounce) — 23 Dec 2026
 
-Last updated at 12/29/2026, 6:14:10 AM
+Last updated at 12/29/2026, 8:18:20 AM
