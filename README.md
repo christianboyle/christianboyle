@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-YCvySFrg56hyy0LM-SbEz8Q-t500x500.jpg">](https://soundcloud.com/furs3y/funk-tribu-furs3y_x_joe-gee)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-wxyz9ApuFjkOPmQB-BFzoDA-t500x500.jpg">](https://soundcloud.com/furs3y/furs3y-x-not-my-problem)
 
 **Artist**: FURS3Y 
 
-**Track**: Funk Tribu FURS3Y_x_JOE GEE
+**Track**: FURS3Y x NOT MY PROBLEM
 
-Last updated at 12/30/2026, 10:15:20 AM
+Last updated at 12/30/2026, 10:17:00 AM
