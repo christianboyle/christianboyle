@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-hfehg0RaIKQO8rDm-OlFAcg-t500x500.jpg">](https://soundcloud.com/stratisbambam/des-vs-inf3rnus-v-4-0)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-DsoV3wWhcYmuPY4J-sTQRUQ-t500x500.jpg">](https://soundcloud.com/djbenfisheroldskool/ben-fisher-italian-house)
 
-**Artist**: INF3RNUS & DJ Des 
+**Artist**: DJ Ben Fisher 
 
-**Track**: Des vs INF3RNUS v 4.0
+**Track**: Ben Fisher - Italian House Classics Vol 1
 
-Last updated at 12/30/2026, 6:52:55 AM
+Last updated at 12/30/2026, 9:53:25 AM
