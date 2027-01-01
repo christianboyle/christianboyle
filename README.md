@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-TzgzRjnCMsH51h7Y-oyWUwg-t500x500.jpg">](https://soundcloud.com/tarrondjdriftbennett/drift-steven-straub-dont-1)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-FGt3yjMaiGS4f3Hp-r74pVA-t500x500.jpg">](https://soundcloud.com/nawtyrecords/liot-cycle?in=nawtyrecords/sets/liot-cycle-ep)
 
-**Artist**: DRIFT & STEVEN STRAUB 
+**Artist**: Liot 
 
-**Track**: DRIFT & STEVEN STRAUB - DONT BELIEVE IN (RADIO EDITOUT TODAY)
+**Track**: Liot - Cycle
 
-Last updated at 1/1/2027, 12:14:15 PM
+Last updated at 1/1/2027, 12:15:50 PM
