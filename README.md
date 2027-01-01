@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-plFOMCApoLVB4vw9-85IwIQ-t500x500.jpg">](https://soundcloud.com/dj-sharpy-music/sharpy-now-i-feel)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-GLQ9VXa5KnDw-0-t500x500.jpg">](https://soundcloud.com/tidyofficial/evolve)
 
-**Artist**: DJ SHARPY - BOOTLEGS 
+**Artist**: Andy Roden, Gav Crayton 
 
-**Track**: Sharpy - Now I Feel
+**Track**: Evolve
 
-Last updated at 1/1/2027, 12:04:55 PM
+Last updated at 1/1/2027, 12:10:05 PM
