@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-h3iXyME5Xle7ilyF-jcK8UA-t500x500.png">](https://soundcloud.com/pauloakenfold/planet-perfecto-844-ft-paul)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-VBAznQ3XKbPyCYGy-b4VGcA-t500x500.jpg">](https://soundcloud.com/dnzrecords/jo-e-dex-dont-want-you)
 
-**Artist**: Paul Oakenfold 
+**Artist**: Jo E Dex 
 
-**Track**: Planet Perfecto 844 ft. Paul Oakenfold
+**Track**: Jo E Dex - Don't Want You
 
-Last updated at 12/31/2026, 2:20:30 PM
+Last updated at 1/1/2027, 8:49:22 AM
