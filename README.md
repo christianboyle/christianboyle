@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-VBAznQ3XKbPyCYGy-b4VGcA-t500x500.jpg">](https://soundcloud.com/dnzrecords/jo-e-dex-dont-want-you)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-Gd92wRNIzTqAKvj5-DY1SrQ-t500x500.jpg">](https://soundcloud.com/ravelibrary123/rufige-kru-ghosts-of-my-life)
 
-**Artist**: Jo E Dex 
+**Artist**: Rave Library 
 
-**Track**: Jo E Dex - Don't Want You
+**Track**: Rufige Kru - Ghosts Of My Life
 
-Last updated at 1/1/2027, 8:49:22 AM
+Last updated at 1/1/2027, 12:03:50 PM
