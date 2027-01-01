@@ -1,9 +1,9 @@
 ## Currently Playing on SoundCloud
 
-[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-Gd92wRNIzTqAKvj5-DY1SrQ-t500x500.jpg">](https://soundcloud.com/ravelibrary123/rufige-kru-ghosts-of-my-life)
+[<img align="left" width="100" src="https://i1.sndcdn.com/artworks-plFOMCApoLVB4vw9-85IwIQ-t500x500.jpg">](https://soundcloud.com/dj-sharpy-music/sharpy-now-i-feel)
 
-**Artist**: Rave Library 
+**Artist**: DJ SHARPY - BOOTLEGS 
 
-**Track**: Rufige Kru - Ghosts Of My Life
+**Track**: Sharpy - Now I Feel
 
-Last updated at 1/1/2027, 12:03:50 PM
+Last updated at 1/1/2027, 12:04:55 PM
